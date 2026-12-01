@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahmed Gamal | Software engineer, one map of everything</title>
+<meta name="description" content="Ahmed Gamal, software engineer from Egypt. Projects, experience and volunteering on one interactive map.">
+<link rel="preload" href="assets/fonts/b8.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<script>document.documentElement.classList.remove("no-js")</script>
+<div class="spot" aria-hidden="true"></div>
+
+<header class="top">
+<p class="top-hint"><i></i>Click any node to open it</p>
+</header>
+
+<main class="map" id="map" aria-label="Ahmed Gamal, as a map">
+<svg class="wires" id="wires" aria-hidden="true"></svg>
+
+<!-- CENTER -->
+<section class="node center" id="n-me" tabindex="0" role="button" aria-label="About Ahmed Gamal" data-hub="me">
+<div class="in">
+<nav class="me-links" aria-label="Profiles">
+<a href="https://github.com/Ahmed-Gamal24" target="_blank" rel="noopener">GitHub</a>
+<a href="https://www.linkedin.com/in/ahmed-gamal4/" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://www.youtube.com/@Ahmed-Gamal4296" target="_blank" rel="noopener">YouTube</a>
+</nav>
+<div class="photo">
+<!-- To change the photo: replace assets/portrait.jpg with another square image (same file name). If the file is missing, a clearly marked placeholder shows instead. -->
+<img id="portrait" src="assets/portrait.jpg" alt="Ahmed Gamal" width="640" height="640">
+<span class="ph-tag" id="ph-tag" hidden>Placeholder portrait</span>
+</div>
+<h1 class="me-name">Ahmed Gamal</h1>
+<p class="me-role">Software engineer</p>
+</div>
+<div class="detail">
+<h2>Ahmed Gamal</h2>
+<p class="kick">Computer Engineering student &middot; Menoufia University, Egypt</p>
+<p>I mostly write C++. I built a memory allocator that tracks leaks, and a soccer game where each player makes its own decisions.</p>
+<p>In Google Summer of Code 2025 I packaged 29 PHP libraries so FOSSology can be installed on Debian. I also built Dawak, an Android app for medicine reminders and prescriptions.</p>
+<p>On YouTube I teach compilers and computer organization in Arabic.</p>
+<p class="d-links"><a href="https://github.com/Ahmed-Gamal24" target="_blank" rel="noopener">GitHub &#8599;</a><a href="https://www.linkedin.com/in/ahmed-gamal4/" target="_blank" rel="noopener">Message me on LinkedIn &#8599;</a><a href="https://www.youtube.com/@Ahmed-Gamal4296" target="_blank" rel="noopener">YouTube &#8599;</a></p>
+</div>
+</section>
+
+<!-- HUBS -->
+<div class="node hub" data-hub="exp" tabindex="0" role="button"><div class="in"><b>Where I&rsquo;ve worked</b><span>Experience &middot; IT training at an oil company and Google Summer of Code</span></div></div>
+<div class="node hub" data-hub="proj" tabindex="0" role="button"><div class="in"><b>Software I&rsquo;ve built</b><span>Projects &middot; from an Android app to a C++ allocator</span></div></div>
+<div class="node hub" data-hub="vol" tabindex="0" role="button"><div class="in"><b>Volunteering</b><span>A 10,000+ member job community and free Arabic courses</span></div></div>
+
+<!-- EXPERIENCE -->
+<article class="node leaf" data-hub="exp" id="n-gupco" tabindex="0" role="button">
+<div class="in"><h3>GUPCO, IT intern</h3><p>Enterprise IT inside a Gulf of Suez petroleum company &middot; 40 hours, Jul 2026</p></div>
+<div class="detail">
+<h2>Information Technology Intern</h2>
+<p class="kick">GUPCO, Gulf of Suez Petroleum Company &middot; Maadi, Cairo &middot; Jun 29 &ndash; Jul 9, 2026</p>
+<p>Learning how enterprise IT supports large-scale operations inside one of Egypt&rsquo;s major petroleum companies. Summer training in the Information Technology &amp; Telecommunication Department, 40 hours in total.</p>
+<figure class="cert tall"><h4>Certificate</h4><a class="cimg" href="assets/certs/gupco-training.jpg" target="_blank" rel="noopener"><img src="assets/certs/gupco-training.jpg" alt="GUPCO summer training certificate, Information Technology and Telecommunication Dept., June 29 to July 9, 2026, 40 hours" width="333" height="480" loading="lazy"></a><p class="d-links"><a href="assets/certs/gupco-training.jpg" target="_blank" rel="noopener">View the certificate &#8599;</a></p></figure>
+</div>
+</article>
+<article class="node leaf" data-hub="exp" id="n-gsoc" tabindex="0" role="button">
+<div class="in"><h3>Google Summer of Code &rsquo;25</h3><p>Made FOSSology installable on Debian: 29 packages &middot; Jun&ndash;Sep 2025</p></div>
+<div class="detail">
+<h2>Debian packaging for FOSSology</h2>
+<p class="kick">Google Summer of Code 2025, Debian Project &middot; Remote &middot; Jun 2 &ndash; Sep 1, 2025</p>
+<p>FOSSology is the Linux Foundation&rsquo;s license-compliance toolkit. My job was to make it a clean, installable Debian package. I created and maintained 29 missing PHP dependency packages, removed bundled libraries, moved build systems to CMake, verified reproducible builds in Docker, and tested login, upload and agent workflows end to end, working with Debian maintainers on policy.</p>
+<div class="ledger"><p><b>29</b> missing dependencies packaged for Debian. One square per package.</p><div class="sq" aria-hidden="true"></div></div>
+<ul class="chips"><li>dpkg</li><li>debhelper</li><li>CMake</li><li>Docker</li><li>CI/CD</li><li>Shell</li><li>Git</li></ul>
+<p class="d-links"><a href="https://github.com/Ahmed-Gamal24/GSoC2025" target="_blank" rel="noopener">GSoC 2025 repository &#8599;</a></p>
+<figure class="cert"><h4>Certificate</h4><a class="cimg" href="assets/certs/gsoc-2025.jpg" target="_blank" rel="noopener"><img src="assets/certs/gsoc-2025.jpg" alt="Google Summer of Code 2025 completion certificate, contributing to FOSSology, June 2 to September 1, 2025" width="484" height="374" loading="lazy"></a><p class="d-links"><a href="assets/certs/gsoc-2025.jpg" target="_blank" rel="noopener">View the certificate &#8599;</a></p></figure>
+</div>
+</article>
+
+<!-- EDUCATION -->
+<div class="node hub" data-hub="edu" tabindex="0" role="button"><div class="in"><b>What I study</b><span>Education &middot; Menoufia University, 2022 to 2027</span></div></div>
+<article class="node leaf" data-hub="edu" id="n-uni" tabindex="0" role="button">
+<div class="in"><h3>Menoufia University</h3><p>B.Sc. Computer Engineering &middot; 2022&ndash;2027</p></div>
+<div class="detail">
+<h2>B.Sc. Computer Engineering</h2>
+<p class="kick">Menoufia University &middot; 2022 &ndash; 2027</p>
+<p>Expected graduation: 2027.</p>
+</div>
+</article>
+
+<!-- PROJECTS -->
+<article class="node leaf" data-hub="proj" id="n-dawak" tabindex="0" role="button">
+<div class="in"><h3>Dawak <span class="ar" lang="ar" dir="rtl">دواك</span></h3><p>My graduation project: Arabic-first medicine reminders and doctor follow-up</p></div>
+<div class="detail">
+<h2>Dawak <span class="ar" lang="ar" dir="rtl">دواك</span></h2>
+<p class="kick">Graduation project &middot; Android app, beta &middot; Arabic / English</p>
+<p class="big">Your day, simpler. Your medicine, on time.</p>
+<img class="shot" src="assets/dawak-today.webp" alt="Dawak today screen, with the next dose one tap away" width="420" height="800" loading="lazy">
+<p>Set your medicine times, hear the alarm, and log each dose in one tap. Prescriptions stay in one record you can turn into reminders or share as PDF. Find verified clinics by specialty, and share your dose report with a doctor or caregiver only if you choose.</p>
+<p>I was responsible for the backend: the database and the REST API.</p>
+<p class="d-links"><a href="https://ahmed-gamal24.github.io/dawak-app/" target="_blank" rel="noopener">Visit the app page &#8599;</a></p>
+</div>
+</article>
+<article class="node leaf" data-hub="proj" id="n-soccer" tabindex="0" role="button">
+<div class="in"><h3>Soccer Game AI</h3><p>2D soccer where every player decides for itself, in C++</p></div>
+<div class="detail">
+<h2>Soccer Game AI</h2>
+<p class="kick">C++ &middot; State machines &middot; Game AI</p>
+<p>Autonomous 2D soccer simulation in modern C++: hierarchical state machines for team strategy and player tactics, a messaging system, and steering behaviors.</p>
+<p class="d-links"><a href="https://github.com/Ahmed-Gamal24/Soccer-Game-AI" target="_blank" rel="noopener">Code on GitHub &#8599;</a></p>
+</div>
+</article>
+<article class="node leaf" data-hub="proj" id="n-mem" tabindex="0" role="button">
+<div class="in"><h3>Low-Level Memory Manager</h3><p>A C++ allocator that tracks leaks and catches corrupted memory</p></div>
+<div class="detail">
+<h2>Low-Level Memory Manager</h2>
+<p class="kick">C++ &middot; Allocators &middot; Systems</p>
+<p>A custom C++ allocator: a structured heap, automated leak tracking, and checks against corrupted memory.</p>
+<p class="d-links"><a href="https://github.com/Ahmed-Gamal24/LowLevel-Memory-Manager" target="_blank" rel="noopener">Code on GitHub &#8599;</a></p>
+</div>
+</article>
+<article class="node leaf" data-hub="proj" id="n-chicken" tabindex="0" role="button">
+<div class="in"><h3>Chicken Invaders</h3><p>Arcade shooter in C++ with object pooling and collisions</p></div>
+<div class="detail">
+<h2>Chicken Invaders</h2>
+<p class="kick">C++ &middot; OOP &middot; Game loop</p>
+<p>2D arcade shooter in modern C++ with object pooling and a deterministic game loop with collision detection.</p>
+<p class="d-links"><a href="https://github.com/Ahmed-Gamal24/Chicken-Invaders-Game" target="_blank" rel="noopener">Code on GitHub &#8599;</a></p>
+</div>
+</article>
+<article class="node leaf" data-hub="proj" id="n-library" tabindex="0" role="button">
+<div class="in"><h3>Library Management System</h3><p>Books, members and borrowing, built in Java</p></div>
+<div class="detail">
+<h2>Library Management System</h2>
+<p class="kick">Java &middot; OOP &middot; Architecture</p>
+<p>A Java system for books, members and borrowing, built for clean architecture.</p>
+<p class="d-links"><a href="https://github.com/Ahmed-Gamal24/library-management-system" target="_blank" rel="noopener">Code on GitHub &#8599;</a></p>
+</div>
+</article>
+
+<!-- VOLUNTEERING -->
+<article class="node leaf" data-hub="vol" id="n-cse" tabindex="0" role="button">
+<div class="in"><h3>CSE Internships, founder</h3><p>WhatsApp community of 10,000+ sharing internships and entry-level jobs</p></div>
+<div class="detail">
+<h2>Founder &amp; Community Manager</h2>
+<p class="kick">CSE Internships &middot; May 2026 &ndash; Present &middot; Volunteering</p>
+<p>I manage a WhatsApp community of 10,000+ followers, sharing internship and entry-level job opportunities to support students and fresh graduates in their career development.</p>
+<p class="d-links"><a href="https://whatsapp.com/channel/0029VbCbPcZI7BeNxYgCs82Z" target="_blank" rel="noopener">The WhatsApp channel &#8599;</a></p>
+</div>
+</article>
+<article class="node leaf" data-hub="vol" id="n-youtube" tabindex="0" role="button">
+<div class="in"><h3>YouTube, educational creator</h3><p>University-level Computer Engineering topics, explained in Arabic</p></div>
+<div class="detail">
+<h2>Educational Content Creator</h2>
+<p class="kick">YouTube &middot; Feb 2024 &ndash; Present &middot; Volunteering</p>
+<p>I create educational YouTube content explaining university-level Computer Engineering topics in Arabic, covering the subjects I struggled with as a student, so the next student has an easier road.</p>
+<div class="course">
+<h4>Compiler Design</h4>
+<p class="ar-title" lang="ar" dir="rtl">الدُّرر البهيّة في شرح المُترجمات الشقيّة</p>
+<p>How a compiler works, from source code to a running program, step by step.</p>
+<p class="d-links"><a href="https://youtube.com/playlist?list=PLY63ei_OBqhs" target="_blank" rel="noopener">Watch the playlist &#8599;</a></p>
+</div>
+<div class="course">
+<h4>Computer Organization &middot; 14 lessons</h4>
+<p class="ar-title" lang="ar" dir="rtl">لنفهم كيف يعمل الحاسوب حقًا</p>
+<p>Clock, registers, buses, micro-operations, memory and instructions.</p>
+<p class="d-links"><a href="https://www.youtube.com/playlist?list=PLX8UCOLtJc27xBs5sJnZjF94uAwde6WWR" target="_blank" rel="noopener">Watch the playlist &#8599;</a></p>
+</div>
+<p class="d-links"><a href="https://www.youtube.com/@Ahmed-Gamal4296" target="_blank" rel="noopener">The channel &#8599;</a></p>
+</div>
+</article>
+</main>
+
+<aside class="panel" id="panel" aria-hidden="true" aria-label="Details">
+<button class="p-close" id="p-close" type="button" aria-label="Close">&times;</button>
+<div class="p-kicker" id="p-kicker"></div>
+<div class="p-body" id="p-body"></div>
+</aside>
+<div class="scrim" id="scrim"></div>
+<script src="js/main.js"></script>
+</body>
+</html>
